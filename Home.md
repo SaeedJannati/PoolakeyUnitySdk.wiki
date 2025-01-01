@@ -26,5 +26,6 @@ Or you can use either resolve or force resolve options in external dependency ma
 ![ForceResolve](https://github.com/user-attachments/assets/984f996e-ba65-472a-9f73-1d4e116dbe65)
 
 Bear in mind that in case of packeges keep being not resolved you may need some sort of a private connection regarding regulation related to your IP location.
+
 Second step: [Connection](https://github.com/cafebazaar/PoolakeyUnitySdk/wiki/Connection)
 
